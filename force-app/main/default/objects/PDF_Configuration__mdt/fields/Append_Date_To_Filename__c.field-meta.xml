@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Append_Date_To_Filename__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Option to add the date to the filename of the generated PDF e.g. MyFile-03/25/2026.pdf</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Append Date To Filename</label>
+    <type>Checkbox</type>
+</CustomField>

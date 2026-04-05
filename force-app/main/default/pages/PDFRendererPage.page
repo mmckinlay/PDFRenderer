@@ -1,0 +1,3 @@
+<apex:page controller="PDFRendererController" renderAs="pdf" applyHtmlTag="false" showHeader="false">
+    <apex:outputText value="{!fileContent}" escape="false"/>
+</apex:page>
